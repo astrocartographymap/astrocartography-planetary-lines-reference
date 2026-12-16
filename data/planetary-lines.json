@@ -1,0 +1,17 @@
+{
+  "angles": ["AC", "DC", "MC", "IC"],
+  "bodies": [
+    {"id": "sun", "name": "Sun", "themes": {"AC": "vitality and self-expression", "DC": "warm partnerships", "MC": "career recognition", "IC": "grounded home pride"}},
+    {"id": "moon", "name": "Moon", "themes": {"AC": "emotional openness", "DC": "nurturing bonds", "MC": "public empathy", "IC": "deep sense of belonging"}},
+    {"id": "mercury", "name": "Mercury", "themes": {"AC": "curiosity and writing", "DC": "intellectual dialogue", "MC": "media and teaching", "IC": "study at home"}},
+    {"id": "venus", "name": "Venus", "themes": {"AC": "charm and aesthetics", "DC": "romance and harmony", "MC": "creative favor", "IC": "comfortable living"}},
+    {"id": "mars", "name": "Mars", "themes": {"AC": "drive and initiative", "DC": "passionate dynamics", "MC": "ambitious push", "IC": "energetic home projects"}},
+    {"id": "jupiter", "name": "Jupiter", "themes": {"AC": "optimism and growth", "DC": "generous allies", "MC": "expansion and opportunity", "IC": "spacious home life"}},
+    {"id": "saturn", "name": "Saturn", "themes": {"AC": "discipline and maturity", "DC": "serious commitments", "MC": "long-term mastery", "IC": "structured foundations"}},
+    {"id": "uranus", "name": "Uranus", "themes": {"AC": "reinvention", "DC": "unconventional ties", "MC": "breakthrough career shifts", "IC": "frequent relocation"}},
+    {"id": "neptune", "name": "Neptune", "themes": {"AC": "imagination", "DC": "idealistic connections", "MC": "artistic calling", "IC": "retreat and spirituality"}},
+    {"id": "pluto", "name": "Pluto", "themes": {"AC": "personal transformation", "DC": "intense bonds", "MC": "deep career overhaul", "IC": "ancestral renewal"}},
+    {"id": "chiron", "name": "Chiron", "themes": {"AC": "healing identity", "DC": "mentoring ties", "MC": "teaching from experience", "IC": "inner restoration"}},
+    {"id": "north-node", "name": "North Node", "themes": {"AC": "growth direction", "DC": "fated meetings", "MC": "purposeful vocation", "IC": "future roots"}}
+  ]
+}
