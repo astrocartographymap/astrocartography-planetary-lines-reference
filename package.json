@@ -1,0 +1,33 @@
+{
+  "name": "astrocartography-planetary-lines-reference",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency astrocartography (locational astrology) planetary lines dataset, Haversine orb-distance calculator, and AC/DC/MC/IC theme resolver.",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./orb-distance": "./src/orb-distance.js",
+    "./data": "./data/planetary-lines.json"
+  },
+  "keywords": [
+    "astrocartography",
+    "locational-astrology",
+    "relocation-astrology",
+    "planetary-lines",
+    "haversine",
+    "orb-distance",
+    "astrology"
+  ],
+  "homepage": "https://astrocartographymap.app/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/astrocartographymap/astrocartography-planetary-lines-reference.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/reference.test.mjs"
+  }
+}
