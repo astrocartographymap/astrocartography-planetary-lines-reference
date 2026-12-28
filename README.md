@@ -3,7 +3,10 @@
 Open-source structured dataset and lightweight JavaScript/JSON reference for **astrocartography (locational astrology)** planetary lines, angular axes, and orb distance thresholds.
 
 - Live Interactive Calculator: [Astrocartography Map](https://astrocartographymap.app/)
+- Birth-Chart Relocation Tool: [Astrocartography Calculator](https://astrocartographymap.app/astrocartography-calculator)
+- Relationship & Venus/DC Analysis: [Astrocartography Love Lines Guide](https://astrocartographymap.app/astrocartography-love-lines)
 - Astronomical Calculation Notes: [Methodology & Ephemeris Reference](https://astrocartographymap.app/method)
+- Directory Listing: [AstrocartographyMap on There's An AI For That (TAAFT)](https://theresanaiforthat.com/ai/astrocartographymap/)
 
 ## The Four Angular Axes
 
